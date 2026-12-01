@@ -1,16 +1,14 @@
-
 import java.util.Locale;
 import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-
         String nombre;
         String aspecto = "🛶";
         boolean continuar = false;
 
-        System.out.print("\n¿Qué nombre le gustaría añadir a tu mascota?");
+        System.out.println("\n¿Qué nombre le gustaría añadir a tu mascota?");
         nombre = sc.nextLine();
 
         while (!continuar) {
